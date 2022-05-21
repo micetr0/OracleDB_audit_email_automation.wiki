@@ -1,6 +1,4 @@
-Welcome to the OracleDB_audit_email_automation wiki!
-
-This is what the dir setup would look like on the server side
+This is what the dir setup would look like on the server side thats running the automation
 
 * Errorlogs / Log  - For logging (should probably combine)
 * Process-Summary - Collection of all the ouputs - this is will all the outputs will be zipped to be mailed to admin for review
