@@ -18,7 +18,9 @@ Task Scheduler(On automation server):
 * Set to run at an interval
 
 Root:
+
 ![image](https://user-images.githubusercontent.com/3849132/169645007-99b32d3b-4056-48db-a9a7-d9c502104a07.png)
 
 Powershell dir setup:
+
 ![image](https://user-images.githubusercontent.com/3849132/169644094-aa01b933-2a3a-4a21-93d1-5e1ce16b0aad.png)
