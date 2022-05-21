@@ -16,6 +16,7 @@ Database setup:
 
 Task Scheduler(On automation server):
 * Set to run at an interval
+
 Root:
 ![image](https://user-images.githubusercontent.com/3849132/169645007-99b32d3b-4056-48db-a9a7-d9c502104a07.png)
 
